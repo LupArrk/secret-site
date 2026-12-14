@@ -1,0 +1,15 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "site.secretcheerdance.app",
+      "sha256_cert_fingerprints": [
+        "6F:B5:94:52:40:C1:BE:2A:25:99:E6:AA:E0:66:77:E0:53:B8:F1:25:C5:82:A2:6E:A6:2B:6B:05:6C:38:90:EB",
+        "DD:FE:71:62:55:27:65:01:1E:FF:29:0D:E4:42:78:DC:80:86:8A:3F:AD:F6:D5:BD:87:C2:37:0D:14:06:CB:40",
+        "1F:C6:36:BE:F6:08:2B:61:54:7E:38:A4:85:8F:01:DF:5C:04:D3:1C:CB:1A:C9:83:26:E6:CF:DE:58:01:DC:E2",
+        "B3:42:62:9F:DD:6B:EA:DE:B4:70:4C:4D:52:D5:22:6C:C3:FA:5E:E6:EA:1E:DB:F8:43:87:5E:58:AF:D9:3B:88"
+      ]
+    }
+  }
+]
